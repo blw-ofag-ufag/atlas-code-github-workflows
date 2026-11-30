@@ -1,6 +1,6 @@
 # 🎨 Frontend Workflow
 
-The frontend workflow (`frontend_workflow.yml`) orchestrates the full CI/CD pipeline for Node/pnpm-based frontends. It chains the following steps: secret scanning, npm audit, Trivy vulnerability scan, unit tests & SonarQube analysis, semantic versioning, publishing a versioned release to S3, opening a PR against the infrastructure repository to bump the deployed version, and a main→develop merge.
+The frontend workflow (`frontend_workflow.yml`) orchestrates the full CI/CD pipeline for Node/pnpm-based frontends. It chains the following steps: secret scanning, npm audit, Trivy vulnerability scan, unit tests & SonarQube analysis, semantic versioning, publishing a versioned release to S3 (only when semantic versioning cut a new version), opening a PR against the infrastructure repository to bump the deployed version, and a main→develop merge.
 
 > [!NOTE]
 > Releases are published to an immutable `releases/v<version>/` path in the S3 bucket — the workflow no longer writes to the bucket root or invalidates a CloudFront cache. The release only goes live once the generated infrastructure PR (which updates `<application-name>_version` in `terraform.auto.tfvars.json`) is reviewed and merged, which re-applies Terraform with the new `origin_path`.
