@@ -54,7 +54,7 @@ jobs:
       - name: pnpm install
         run: pnpm install --frozen-lockfile --ignore-scripts
 
-      - uses: actions/create-github-app-token@v3.3.0
+      - uses: actions/create-github-app-token@v3.4.0
         id: app-token
         env:
           SEMVER_APP_ID: ${{ inputs.app-id }}

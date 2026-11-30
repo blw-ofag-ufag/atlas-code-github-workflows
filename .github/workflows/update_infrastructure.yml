@@ -59,7 +59,7 @@ jobs:
     environment: ${{ inputs.environment }}
 
     steps:
-      - uses: actions/create-github-app-token@v3.3.0
+      - uses: actions/create-github-app-token@v3.4.0
         id: app-token
         env:
           GH_APP_ID: ${{ inputs.app-id }}
