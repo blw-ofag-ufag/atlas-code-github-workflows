@@ -235,3 +235,13 @@ jobs:
       environment: ${{ inputs.environment }}
     secrets:
       DEPLOYMENT_APP_PRIVATE_KEY: ${{ secrets.DEPLOYMENT_APP_PRIVATE_KEY }}
+
+  merge-main-develop:
+    name: '.'
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+    uses: ./.github/workflows/merge_main_develop.yml
+    needs: [ semantic-release ]
+    secrets:
+      SEMVER_PRIVATE_KEY: ${{ secrets.SEMVER_PRIVATE_KEY }}
+    with:
+      app-id: ${{ inputs.semver-app-id }}
