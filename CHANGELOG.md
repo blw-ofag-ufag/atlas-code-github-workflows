@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.4](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/compare/v1.9.3...v1.9.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([0603545](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/commit/06035453b2aebfbd65f3bb05af8945ec0f4aa11b))
+* **frontend:** publish to S3 only when a new version is released ([#58](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/issues/58)) ([7932060](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/commit/79320602520e79fda5de37c5c009dd919027007b))
+
 ## [1.9.3](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/compare/v1.9.2...v1.9.3) (2026-11-26)
 
 
