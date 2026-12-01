@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.5](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/compare/v1.9.4...v1.9.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **e2e:** merge main back into develop after a release ([#62](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/issues/62)) ([c1bd4e8](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/commit/c1bd4e8c1c239966a3c97d0d5759df327f43e376))
+
 ## [1.9.4](https://github.com/blw-ofag-ufag/atlas-code-github-workflows/compare/v1.9.3...v1.9.4) (2026-12-01)
 
 
