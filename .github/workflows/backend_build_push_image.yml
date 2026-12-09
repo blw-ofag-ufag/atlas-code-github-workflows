@@ -108,7 +108,7 @@ jobs:
 
       - name: Set up Node.js
         if: ${{ inputs.enable-pnpm-build }}
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
           cache: pnpm
@@ -146,7 +146,7 @@ jobs:
         run: echo "IMAGE_TAG=${VERSION}" >> $GITHUB_ENV
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_DEPLOYMENT_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
