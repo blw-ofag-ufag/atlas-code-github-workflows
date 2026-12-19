@@ -53,14 +53,14 @@ jobs:
       # Assumed directly, without role chaining (ADR-1005).
       - name: Configure AWS credentials for the ECR pull
         if: ${{ inputs.ecr-pull-role-arn != '' }}
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: ${{ inputs.ecr-pull-role-arn }}
           aws-region: ${{ inputs.aws-region }}
 
       - name: Login to AWS ECR
         if: ${{ inputs.ecr-pull-role-arn != '' }}
-        uses: aws-actions/amazon-ecr-login@v2.2.0
+        uses: aws-actions/amazon-ecr-login@v2.2.1
 
       - name: Restore Maven Cache
         uses: actions/cache/restore@v6.1.0
